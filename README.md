@@ -2,7 +2,7 @@
 
 ## Platform Engineer | DevSecOps Engineer | SRE | Cloud Infrastructure
 
-I'm a **DevOps Engineer at AmaliTech** in Accra, Ghana. I build and run **secure, production-ready cloud platforms on AWS**, from the delivery pipelines to production monitoring.
+I'm a **DevOps Engineer** based in Accra, Ghana. I build and run **secure, production-ready cloud platforms on AWS**, from the delivery pipelines to production monitoring.
 
 My work covers CI/CD, Infrastructure as Code, DevSecOps, observability and backend engineering in **Python** and **TypeScript**. I'm an **AWS Certified Solutions Architect – Associate** and a **Kubernetes and Cloud Native Associate**.
 
@@ -31,7 +31,7 @@ My work covers CI/CD, Infrastructure as Code, DevSecOps, observability and backe
 
 # 💼 Selected Experience
 
-## AmaliTech · DevOps Engineer
+## DevOps Engineer
 **November 2025 – Present**
 
 - Own delivery, infrastructure, observability and security for a production platform on **AWS**
@@ -42,7 +42,7 @@ My work covers CI/CD, Infrastructure as Code, DevSecOps, observability and backe
 - Traced a CI out-of-memory crash to a test memory leak, cutting per-test memory by **96%**
 - Add supply-chain security scanning to pipelines and lead AWS cost optimisation
 
-## AWS re/Start, AmaliTech · Cloud Practitioner
+## AWS re/Start · Cloud Practitioner
 **April – July 2024**
 
 - Designed a custom **VPC** with subnets, route tables and security groups

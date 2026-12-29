@@ -29,6 +29,34 @@ My work focuses on cloud infrastructure, Infrastructure as Code, CI/CD automatio
 
 ---
 
+# 💼 Selected Experience
+
+## AmaliTech · DevOps Engineer
+**November 2025 – Present**
+
+- Own delivery, infrastructure, observability and security for a production platform on **AWS**
+- Moved CI/CD from GitHub Actions to self-hosted **Jenkins**
+- Shipped **zero-downtime blue-green deployments**
+- Manage infrastructure and configuration with **Terraform** and **Ansible**
+- Built monitoring with **Prometheus, Grafana, Loki and OpenTelemetry**, roughly halving alert noise
+- Traced a CI out-of-memory crash to a test memory leak, cutting per-test memory by **96%**
+- Add supply-chain security scanning to pipelines and lead AWS cost optimisation
+
+## AWS re/Start, AmaliTech · Cloud Practitioner
+**April – July 2024**
+
+- Designed a custom **VPC** with subnets, route tables and security groups
+- Built a fault-tolerant application tier with **Auto Scaling** behind a load balancer
+
+## ALX Software Engineering Program · Full-Stack Developer
+**January – August 2023**
+
+- Built and deployed an Airbnb clone with **Python, MySQL, Nginx and Gunicorn**
+- Load-balanced web servers with **HAProxy** and TLS termination, and automated setup with **Puppet**
+- Fixed an Nginx misconfiguration that failed **47% of requests** under load, and wrote the postmortem
+
+---
+
 # 🛠 Technology Stack
 
 ## ☁️ Cloud & Infrastructure

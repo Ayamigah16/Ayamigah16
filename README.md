@@ -2,9 +2,9 @@
 
 ## Platform Engineer | DevSecOps Engineer | SRE | Cloud Infrastructure
 
-I design and build **secure, scalable, and production-ready cloud platforms** on AWS.
+I'm a **DevOps Engineer at AmaliTech** in Accra, Ghana. I build and run **secure, production-ready cloud platforms on AWS**, from the delivery pipelines to production monitoring.
 
-My work focuses on cloud infrastructure, Infrastructure as Code, CI/CD automation, DevSecOps, observability, platform reliability, and backend engineering. I enjoy building systems that are **secure by design, observable by default, resilient under failure, and automated end-to-end.**
+My work covers CI/CD, Infrastructure as Code, DevSecOps, observability and backend engineering in **Python** and **TypeScript**. I'm an **AWS Certified Solutions Architect – Associate** and a **Kubernetes and Cloud Native Associate**.
 
 ---
 
@@ -12,7 +12,7 @@ My work focuses on cloud infrastructure, Infrastructure as Code, CI/CD automatio
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abraham-ayamigah-a75665229)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/AbKc320)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abrahamayamigah070@gmail.com)
 
 ---
 
@@ -171,6 +171,7 @@ My work focuses on cloud infrastructure, Infrastructure as Code, CI/CD automatio
 
 # 📜 Certifications
 
+- AWS Certified Solutions Architect – Associate
 - AWS Certified Cloud Practitioner
 - Kubernetes and Cloud Native Essentials
 - Kubernetes and Cloud Native Associate
